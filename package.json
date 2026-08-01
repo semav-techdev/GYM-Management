@@ -37,7 +37,7 @@
     "balanced-match": "^4.0.4",
     "base64-js": "^1.5.1",
     "boolean": "^3.2.0",
-    "brace-expansion": "^5.0.6",
+    "brace-expansion": "^5.0.8",
     "buffer-crc32": "^0.2.13",
     "buffer-from": "^1.1.2",
     "builder-util": "^26.8.1",
